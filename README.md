@@ -1,2 +1,3 @@
-# office-task
-office task compilation
+Student management system
+Expense tracker
+Mini challenges
